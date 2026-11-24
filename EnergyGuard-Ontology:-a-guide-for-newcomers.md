@@ -1,4 +1,3 @@
-# EnergyGuard Ontology: a guide for newcomers
 
 ## What is this?
 
